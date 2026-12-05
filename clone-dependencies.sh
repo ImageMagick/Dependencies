@@ -42,7 +42,7 @@ clone_dependencies()
   clone 'bzip2' 'abffe764f875f71d051efb19d4c83139375f82d7'
   clone 'de265' '5a0bf9f624d810de6af20e41ac3cfd92bf7de508'
   clone 'exr' '867a34b478227ff8d52aed47ee7dce933eb265d8'
-  clone 'ffi' 'db10ea33b3f330a8df7ea987034a6753971c90f2'
+  clone 'ffi' '662eeec64bf7ae658cee7a31f0b05d75c0b3c913'
   clone 'freetype' 'c872866d7b45c6926d82a636c3f9055472e6c334'
   clone 'glib' 'a6e49289595163c1fad25af24f58e0fd6a05cc2c'
   clone 'heif' '498042a72e805c50e5e84b57e15327f3cfdf6a63'
