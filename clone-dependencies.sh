@@ -77,7 +77,7 @@ clone_dependencies()
   clone 'pango' '0b1e4536e0005f3c36b523c17ea12322490efd45'
   clone 'pixman' 'f7b55a8d3c39380724da9fbdef72ad70be800efc'
   clone 'raqm' 'a699b8b7838acb4ac8d5891f42ecf3d84a00a9ad'
-  clone 'rsvg' '227ecf724e7b972efab84cf654aae23c981bc548'
+  clone 'rsvg' '3184faabd9aba9de966bd9b685aceddd25b1b9e5'
   clone 'zip' '4fb2753af4c718080b62fbadda0e99fd9178ab6a'
 
   case "$platform" in
