@@ -23,7 +23,8 @@ download_configure()
   download_release "Configure" "$version" "Configure.Release.arm64.exe"
   download_release "Configure" "$version" "Configure.Release.x86.exe"
   download_release "Configure" "$version" "files.zip"
-  unzip -o "files.zip" && rm "files.zip"
+  7z x -y "files.zip"
+  rm "files.zip"
 
   cd ..
 }
