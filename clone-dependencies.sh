@@ -127,7 +127,7 @@ clone_non_windows_dependencies()
 
   cd "NonWindowsDependencies"
 
-  clone 'fontconfig' '3625ade71143eab617de9fb595ab5c8452684cc1'
+  clone 'fontconfig' '15d604af709225a1a1f810dd0ea7c8b52d04d488'
 
   cd ..
 }
